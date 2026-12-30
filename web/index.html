@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
     <!--
       If you are serving your web app in a path other than the root, change the
       href value below to reflect the base path you are serving from.
@@ -33,8 +34,15 @@
     <title>Flutter Magic Balls</title>
     <link href="manifest.json" rel="manifest">
 
+  <style>
+    #app { position: fixed; inset: 0 0 2rem; }
+    .built-by { position: fixed; inset: auto 0 0; box-sizing: border-box; height: 2rem; border-top: 1px solid rgb(128 128 128 / 0.3); color-scheme: dark; background: Canvas; color: CanvasText; font: 0.8125rem/2rem system-ui, sans-serif; text-align: center; }
+    .built-by a { color: inherit; font-weight: 600; }
+  </style>
 </head>
 <body>
+  <div id="app"></div>
+  <footer class="built-by">Built by <a href="https://sharmadhiraj.com/" target="_blank" rel="noopener">Dhiraj Sharma</a></footer>
 <script async src="flutter_bootstrap.js"></script>
 </body>
 </html>
